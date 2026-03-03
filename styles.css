@@ -1,0 +1,15 @@
+body {
+  background-color: pink;
+}
+
+h1 {
+  color: salmon;
+}
+
+p {
+  color: black;
+}
+
+td:hover, th:hover {
+  background-color: lavender;
+}
